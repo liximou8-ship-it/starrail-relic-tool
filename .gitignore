@@ -1,0 +1,30 @@
+# 依赖
+node_modules/
+
+# 构建产物
+dist/
+
+# 临时目录与截图
+.tmp/
+.screenshots/
+.trae-html-share-packages/
+
+# Python
+__pycache__/
+*.py[cod]
+
+# 日志与本地环境
+*.log
+npm-debug.log*
+.env
+.env.*
+
+# 临时笔记与抓取缓存
+prompt.txt
+scripts/cache_*.json
+
+# 编辑器 / 系统
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
